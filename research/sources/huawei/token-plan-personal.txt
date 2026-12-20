@@ -1,0 +1,20 @@
+来源: https://support.huaweicloud.com/Token-plan-maas/tokenplan-maas-0001.html
+更新时间: 2026-11-16（页面标注）
+访问时间: 2026-12-21（Asia/Shanghai）
+
+官方页面关键原文摘录（通过 web_fetch 读取；直接 curl 被站点安全验证拦截）：
+
+表1 Token Plan个人版套餐详情
+模型名称: GLM-5.3 / DeepSeek-V4.1-Flash-1017
+Lite: 每订阅月 5000万 Tokens，¥59/月
+Standard: 每订阅月 1.3亿 Tokens，¥149/月
+Pro: 每订阅月 3.8亿 Tokens，¥399/月
+Max: 每订阅月 8.8亿 Tokens，¥799/月
+
+约束限制：
+- 套餐额度仅在AI工具中生效，不可用于API调用。
+- Token Plan个人版套餐采用通用Token统一抵扣机制，不区分输入、输出和缓存命中，按实际Token消耗扣减套餐额度。
+- 仅支持西南-贵阳一区域；主要面向个人开发者。
+- 每日限量发售；同一用户每月限购一次套餐。
+- 已购买套餐不支持退订。
+- Token Plan Max套餐用量耗尽后，可切换至按需付费继续使用。
